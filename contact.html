@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Bristol Harbour Cafe.">
+  <title>Contact | Bristol Harbour Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">☕</span><span>Bristol Harbour <em>Cafe</em></span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Our menu</a>
+      <a class="active" href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <section class="page-heading">
+      <p class="eyebrow">We'd love to hear from you</p>
+      <h1>Say <span>hello.</span></h1>
+      <p>Questions, comments or just want to say hello? Send us a message.</p>
+    </section>
+
+    <section class="contact-layout">
+      <div class="contact-details">
+        <p class="eyebrow">Come on in</p>
+        <h2>Find us by<br>the harbour.</h2>
+        <div class="detail-item"><span class="detail-icon">⌖</span><div><strong>Our address</strong><p>Harbour number 23<br>Bristol city centre</p></div></div>
+        <div class="detail-item"><span class="detail-icon">◷</span><div><strong>Opening hours</strong><p>Monday – Saturday<br>9:00am – 5:00pm</p></div></div>
+        <p class="contact-small">Pop in for a coffee. There's always a seat waiting.</p>
+      </div>
+
+      <form class="contact-form" action="#" method="post">
+        <h2>Send us a message</h2>
+        <p class="form-intro">Fill in the details below and write us a note.</p>
+        <label for="visitor-name">Your name</label>
+        <input id="visitor-name" name="visitor-name" type="text" placeholder="e.g. Alex Smith" autocomplete="name" required>
+
+        <label for="visitor-email">Email address</label>
+        <input id="visitor-email" name="visitor-email" type="email" placeholder="you@example.com" autocomplete="email" required>
+
+        <label for="message">Your message</label>
+        <textarea name="message" id="message" rows="5" placeholder="Write your message here..." required></textarea>
+
+        <button class="button button-primary" type="submit">Send message <span aria-hidden="true">→</span></button>
+        <p class="form-note">This demo form needs a form service or server connection to deliver messages.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">☕</span><span>Bristol Harbour <em>Cafe</em></span></a>
+    <p>Good coffee, good company, right here in Bristol.</p>
+    <span>© 2026 Bristol Harbour Cafe</span>
+  </footer>
+</body>
+</html>
